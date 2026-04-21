@@ -1,0 +1,14 @@
+{
+  "name": "servicenetzero",
+  "local_port": 3000,
+  "entrypoint": "bun run dev",
+  "publish": {
+    "label": "servicenetzero",
+    "type": "http",
+    "entrypoint": "bun run prod",
+    "published_port": 3000,
+    "env": {
+      "NODE_ENV": "production"
+    }
+  }
+}

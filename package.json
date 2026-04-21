@@ -1,0 +1,11 @@
+{
+  "name": "servicenetzero",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "bun run server.ts",
+    "prod": "bun run server.ts"
+  },
+  "dependencies": {
+    "bun": "latest"
+  }
+}
