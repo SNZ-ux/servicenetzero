@@ -1,0 +1,185 @@
+category,snz_id,snz_name_en,factor_kg_co2e_per_kg,tier,source_detail,agribalyse_code,agribalyse_row_name_fr,agribalyse_base_value,quantis_anchor_used,adjustment_ratio,agribalyse_dqr,confidence,notes
+Beef,beef_tenderloin,Beef tenderloin,28.9,C,AGRIBALYSE 3.1.1 direct (raw),6111,"Boeuf, faux-filet, cru",28.9,,,2.85,Medium-High,Quantis beef 27.181 ≈ AGB cluster; AGB used for cut-level granularity
+Beef,beef_ribeye,Beef ribeye / entrecôte,29.1,C,AGRIBALYSE 3.1.1 direct (raw),6103,"Boeuf, entrecôte, crue",29.1,,,2.89,Medium-High,Quantis beef 27.181 ≈ AGB cluster; AGB used for cut-level granularity
+Beef,beef_striploin,Beef striploin,28.9,C,AGRIBALYSE 3.1.1 direct (raw),6111,"Boeuf, faux-filet, cru",28.9,,,2.85,Medium-High,Quantis beef 27.181 ≈ AGB cluster; AGB used for cut-level granularity
+Beef,beef_sirloin,Beef sirloin,28.9,C,AGRIBALYSE 3.1.1 direct (raw),6206,"Boeuf, rumsteck, cru",28.9,,,2.85,Medium-High,Quantis beef 27.181 ≈ AGB cluster; AGB used for cut-level granularity
+Beef,beef_short_rib,Beef short rib,29.1,C,AGRIBALYSE 3.1.1 direct (raw),6122,"Boeuf, plat de côtes, cru",29.1,,,2.89,Medium-High,Quantis beef 27.181 ≈ AGB cluster; AGB used for cut-level granularity
+Beef,beef_chuck,Beef chuck / shoulder,28.9,C,AGRIBALYSE 3.1.1 direct (raw),6002,"Boeuf, épaule, crue",28.9,,,2.85,Medium-High,Quantis beef 27.181 ≈ AGB cluster; AGB used for cut-level granularity
+Beef,beef_brisket,Beef brisket,29.1,C,AGRIBALYSE 3.1.1 direct (raw),6122,"Boeuf, plat de côtes, cru",29.1,,,2.89,Medium-High,Quantis beef 27.181 ≈ AGB cluster; AGB used for cut-level granularity
+Beef,beef_flank_skirt,Beef flank / skirt,28.9,C,AGRIBALYSE 3.1.1 direct (raw),6130,"Boeuf, hampe, crue",28.9,,,2.85,Medium-High,Quantis beef 27.181 ≈ AGB cluster; AGB used for cut-level granularity
+Beef,beef_round,Beef round / topside,28.9,C,AGRIBALYSE 3.1.1 direct (raw),6102,"Boeuf, gîte à la noix, cru",28.9,,,2.85,Medium-High,Quantis beef 27.181 ≈ AGB cluster; AGB used for cut-level granularity
+Beef,beef_steak_general,Beef steak (generic),28.9,C,AGRIBALYSE 3.1.1 direct (raw),6201,"Boeuf, steak ou bifteck, cru",28.9,,,2.85,Medium-High,Quantis beef 27.181 ≈ AGB cluster; AGB used for cut-level granularity
+Beef,beef_ground_15,"Beef ground, 15% fat (raw)",17.5,C,AGRIBALYSE 3.1.1 direct,6260,"Haché à base de bœuf, 15% MG, cru",17.5,,,3.05,Low-Medium,AGB ground beef value (17.5) is materially lower than whole muscle (28.9). Likely reflects different mass balance assumptions for ground product. Flagged as open vulnerability — recommend Quantis beef 27.181 if using ground beef as a generic beef proxy in event totals.
+Beef,veal_tenderloin,Veal tenderloin / filet,23.2,C,AGRIBALYSE 3.1.1 direct (raw),6530,"Veau, filet, cru",23.2,,,2.87,Medium,No Quantis veal analog
+Beef,veal_escalope,Veal escalope / cutlet,23.2,C,AGRIBALYSE 3.1.1 direct (raw),6521,"Veau, escalope, crue",23.2,,,2.87,Medium,No Quantis veal analog
+Beef,veal_chop,Veal chop / loin,23.3,C,AGRIBALYSE 3.1.1 direct (raw),6510,"Veau, côte, crue",23.3,,,2.94,Medium,No Quantis veal analog
+Beef,veal_shoulder,Veal shoulder,18.6,C,AGRIBALYSE 3.1.1 direct (raw),6560,"Veau, épaule, crue",18.6,,,2.94,Medium,No Quantis veal analog
+Lamb,lamb_chop,Lamb chop,41.3,C,AGRIBALYSE 3.1.1 direct (raw); no Quantis lamb data,21500,"Agneau, côtelette, crue",41.3,,,2.97,Low-Medium,No Quantis lamb data. EU lamb production may differ from US (smaller US lamb sector).
+Lamb,lamb_loin,Lamb loin,41.3,C,AGRIBALYSE 3.1.1 direct (raw); no Quantis lamb data,21516,"Agneau, côte filet, crue",41.3,,,2.97,Low-Medium,No Quantis lamb data. EU lamb production may differ from US (smaller US lamb sector).
+Lamb,lamb_leg,Lamb leg / gigot,41.3,C,AGRIBALYSE 3.1.1 direct (raw); no Quantis lamb data,21502,"Agneau, gigot, cru",41.3,,,2.97,Low-Medium,No Quantis lamb data. EU lamb production may differ from US (smaller US lamb sector).
+Lamb,lamb_shoulder,Lamb shoulder,33.0,C,AGRIBALYSE 3.1.1 direct (raw); no Quantis lamb data,21504,"Agneau, épaule, crue",33.0,,,2.97,Low-Medium,No Quantis lamb data. EU lamb production may differ from US (smaller US lamb sector).
+Lamb,lamb_shank,Lamb shank (mutton proxy),33.0,C,AGRIBALYSE 3.1.1 direct (raw); no Quantis lamb data,21001,"Mouton, viande, crue",33.0,,,2.97,Low-Medium,No Quantis lamb data. EU lamb production may differ from US (smaller US lamb sector).
+Pork,pork_tenderloin,Pork tenderloin,5.54,B,AGRIBALYSE × Quantis-derived pork ratio (0.842),28201,"Porc, filet, maigre, cru",6.58,Quantis pork (5.540),0.842,2.85,Medium,Ratio derived from Quantis 5.540 / AGB pork filet 6.58
+Pork,pork_loin,Pork loin,5.54,B,AGRIBALYSE × Quantis-derived pork ratio (0.842),28003,"Porc, longe, crue",6.58,Quantis pork (5.540),0.842,2.85,Medium,Ratio derived from Quantis 5.540 / AGB pork filet 6.58
+Pork,pork_chop,Pork chop,5.708,B,AGRIBALYSE × Quantis-derived pork ratio (0.842),28100,"Porc, côte, crue",6.78,Quantis pork (5.540),0.842,2.85,Medium,Ratio derived from Quantis 5.540 / AGB pork filet 6.58
+Pork,pork_shoulder,Pork shoulder / butt,5.708,B,AGRIBALYSE × Quantis-derived pork ratio (0.842),28001,"Porc, épaule, crue",6.78,Quantis pork (5.540),0.842,2.85,Medium,Ratio derived from Quantis 5.540 / AGB pork filet 6.58
+Pork,pork_belly,Pork belly,5.54,B,AGRIBALYSE × Quantis-derived pork ratio (0.842),28002,"Porc, poitrine, crue",6.58,Quantis pork (5.540),0.842,2.85,Medium,Ratio derived from Quantis 5.540 / AGB pork filet 6.58
+Pork,pork_jowl,Pork jowl / cheek,5.54,B,AGRIBALYSE × Quantis-derived pork ratio (0.842),28471,"Porc, gorge, découennée, crue",6.58,Quantis pork (5.540),0.842,2.85,Medium,Ratio derived from Quantis 5.540 / AGB pork filet 6.58
+Pork,pork_ribs,"Pork ribs (raw, spare)",5.708,B,AGRIBALYSE × Quantis-derived pork ratio (0.842),28400,"Porc, travers, cru",6.78,Quantis pork (5.540),0.842,2.85,Medium,Ratio derived from Quantis 5.540 / AGB pork filet 6.58
+Pork,pork_ham_raw,"Pork ham, raw",6.988,B,AGRIBALYSE × Quantis-derived pork ratio (0.842),28473,"Porc, jambon sans jarret, sans bateau, découenné, dégraisssé, désossé, cru",8.3,Quantis pork (5.540),0.842,2.85,Medium,Ratio derived from Quantis 5.540 / AGB pork filet 6.58
+Pork,pork_ham_cooked,"Pork ham, cooked (deli)",7.65,C,AGRIBALYSE 3.1.1 direct,28910,"Jambon cuit, choix",7.65,,,2.97,Medium,Cooked product — different system boundary than raw cuts; use AGB direct
+Pork,pork_bacon,Bacon (cured),7.42,C,AGRIBALYSE 3.1.1 chorizo proxy (closest cured pork),30315,Chorizo,7.42,,,2.96,Low-Medium,AGRIBALYSE has no bacon entry. Chorizo (7.42) used as cured pork proxy. US bacon may differ — flagged for future research.
+Pork,pork_prosciutto,Prosciutto / jambon cru,13.6,C,AGRIBALYSE 3.1.1 direct,28800,Jambon cru,13.6,,,2.91,Medium,Cured raw ham — high carbon due to mass loss in curing
+Pork,pork_sausage_general,Pork sausage (generic),5.44,A,Quantis Foodservice direct,,,,Quantis sausage,,,High,Quantis 2020 dataset includes sausage as separate item
+Poultry,chicken_breast,"Chicken breast, raw",4.386,A,Quantis Foodservice direct,36017,"Poulet, filet, sans peau, cru",5.58,Quantis chicken,,2.09,High,AGB equivalent: 5.58. Quantis preferred for US context.
+Poultry,chicken_thigh,Chicken thigh,4.543,B,AGRIBALYSE × Quantis-derived chicken ratio (0.786),36002,"Poulet, cuisse, viande et peau, cru",5.78,Quantis chicken (4.386),0.786,2.08,Medium,Ratio derived from Quantis 4.386 / AGB chicken filet 5.58
+Poultry,chicken_thigh_boneless,"Chicken thigh, boneless",4.543,B,AGRIBALYSE × Quantis-derived chicken ratio (0.786),36024,"Poulet, cuisse, viande, cru",5.78,Quantis chicken (4.386),0.786,2.08,Medium,Ratio derived from Quantis 4.386 / AGB chicken filet 5.58
+Poultry,chicken_drumstick,Chicken drumstick,4.543,B,AGRIBALYSE × Quantis-derived chicken ratio (0.786),36022,"Poulet, pilon, cru",5.78,Quantis chicken (4.386),0.786,2.08,Medium,Ratio derived from Quantis 4.386 / AGB chicken filet 5.58
+Poultry,chicken_wing,Chicken wing,4.543,B,AGRIBALYSE × Quantis-derived chicken ratio (0.786),36023,"Poulet, aile, viande et peau, cru",5.78,Quantis chicken (4.386),0.786,2.08,Medium,Ratio derived from Quantis 4.386 / AGB chicken filet 5.58
+Poultry,chicken_whole,"Chicken, whole bird",4.543,B,AGRIBALYSE × Quantis-derived chicken ratio (0.786),36007,"Poulet (var. blanc), viande et peau, cru",5.78,Quantis chicken (4.386),0.786,2.08,Medium,Ratio derived from Quantis 4.386 / AGB chicken filet 5.58
+Poultry,chicken_meat_only,"Chicken, meat only (mixed)",3.584,B,AGRIBALYSE × Quantis-derived chicken ratio (0.786),36003,"Poulet, viande, crue",4.56,Quantis chicken (4.386),0.786,2.09,Medium,Ratio derived from Quantis 4.386 / AGB chicken filet 5.58
+Poultry,turkey_breast,Turkey breast,4.386,B,AGRIBALYSE × Quantis chicken ratio (0.786) as poultry analog,36304,"Dinde, escalope, crue",5.58,Quantis chicken (4.386),0.786,2.13,Medium-Low,Turkey not in Quantis. Chicken ratio used as closest poultry analog.
+Poultry,turkey_thigh,Turkey thigh,4.543,B,AGRIBALYSE × Quantis chicken ratio (0.786) as poultry analog,36305,"Dinde, cuisse, viande et peau, crue",5.78,Quantis chicken (4.386),0.786,2.12,Medium-Low,Turkey not in Quantis. Chicken ratio used as closest poultry analog.
+Poultry,turkey_whole,"Turkey, whole",3.584,B,AGRIBALYSE × Quantis chicken ratio (0.786) as poultry analog,36300,"Dinde, viande et peau, crue",4.56,Quantis chicken (4.386),0.786,2.13,Medium-Low,Turkey not in Quantis. Chicken ratio used as closest poultry analog.
+Poultry,duck_breast,Duck breast / magret,14.6,C,AGRIBALYSE 3.1.1 direct (raw),36206,"Canard, magret, cru",14.6,,,2.91,Medium-Low,No Quantis duck. AGB direct. Note: magret (14.6) reflects fattened duck production.
+Poultry,duck_leg,Duck leg,4.68,C,AGRIBALYSE 3.1.1 direct (raw),36203,"Canard, cuisse avec peau, sans os, crue",4.68,,,2.47,Medium-Low,No Quantis duck. AGB direct. Note: magret (14.6) reflects fattened duck production.
+Poultry,duck_meat_skin,"Duck, meat with skin",7.59,C,AGRIBALYSE 3.1.1 direct (raw),36204,"Canard, viande et peau, cru",7.59,,,2.98,Medium-Low,No Quantis duck. AGB direct. Note: magret (14.6) reflects fattened duck production.
+Poultry,guinea_fowl,Guinea fowl / pintade,5.78,C,AGRIBALYSE direct,36700,"Pintade, crue",5.78,,,2.12,Medium-Low,No Quantis analog
+Poultry,goose,Goose,5.31,C,AGRIBALYSE direct,36500,"Oie, viande crue",5.31,,,2.12,Low,Specialty item
+Seafood,tuna_fresh,"Tuna, fresh",3.925,A,Quantis Foodservice direct,26053,"Thon, cru",4.98,Quantis tuna,,2.9,High,
+Seafood,tilapia,Tilapia,6.56,A,Quantis Foodservice direct,,,,Quantis tilapia,,,High,
+Seafood,salmon_farmed,"Salmon, farmed",5.55,C,AGRIBALYSE 3.1.1 direct (raw),26036,"Saumon, cru, élevage",5.55,,,2.52,Medium,No US-specific LCA available. AGB DQR > 3 indicates higher uncertainty.
+Seafood,trout_farmed,"Trout, farmed",6.17,C,AGRIBALYSE 3.1.1 direct (raw),27009,"Truite arc en ciel, crue, élevage",6.17,,,2.93,Medium,No US-specific LCA available. AGB DQR > 3 indicates higher uncertainty.
+Seafood,cod,Cod / cabillaud,12.0,C,AGRIBALYSE 3.1.1 direct (raw),26043,"Cabillaud, cru",12.0,,,3.07,Low-Medium,No US-specific LCA available. AGB DQR > 3 indicates higher uncertainty.
+Seafood,halibut_proxy,Halibut / white fish (cod proxy),12.0,C,AGRIBALYSE 3.1.1 direct (raw),26043,"Cabillaud, cru",12.0,,,3.07,Low,No US-specific LCA available. AGB DQR > 3 indicates higher uncertainty.
+Seafood,sole,Sole,7.48,C,AGRIBALYSE 3.1.1 direct (raw),26058,"Sole, crue",7.48,,,3.04,Low-Medium,No US-specific LCA available. AGB DQR > 3 indicates higher uncertainty.
+Seafood,sea_bream,"Sea bream, farmed",12.3,C,AGRIBALYSE 3.1.1 direct (raw),26088,"Dorade royale ou daurade ou vraie daurade, crue, élevage",12.3,,,2.94,Low-Medium,No US-specific LCA available. AGB DQR > 3 indicates higher uncertainty.
+Seafood,sea_bream_wild,"Sea bream, wild",10.1,C,AGRIBALYSE 3.1.1 direct (raw),26080,"Dorade royale, ou daurade ou vraie daurade, crue, sauvage",10.1,,,3.05,Low-Medium,No US-specific LCA available. AGB DQR > 3 indicates higher uncertainty.
+Seafood,swordfish,Swordfish,4.69,C,AGRIBALYSE 3.1.1 direct (raw),26082,"Espadon, cru",4.69,,,2.99,Low-Medium,No US-specific LCA available. AGB DQR > 3 indicates higher uncertainty.
+Seafood,mackerel,Mackerel,2.62,C,AGRIBALYSE 3.1.1 direct (raw),26051,"Maquereau, cru",2.62,,,2.74,Medium,No US-specific LCA available. AGB DQR > 3 indicates higher uncertainty.
+Seafood,herring,Herring,2.68,C,AGRIBALYSE 3.1.1 direct (raw),26011,"Hareng, cru",2.68,,,2.74,Medium,No US-specific LCA available. AGB DQR > 3 indicates higher uncertainty.
+Seafood,sardine,Sardine,2.28,C,AGRIBALYSE 3.1.1 direct (raw),26065,"Sardine, crue",2.28,,,2.72,Medium,No US-specific LCA available. AGB DQR > 3 indicates higher uncertainty.
+Seafood,monkfish,Monkfish / lotte,12.0,C,AGRIBALYSE direct,26018,"Lotte ou baudroie, crue",12.0,,,3.21,Low,
+Seafood,shrimp,"Shrimp, raw",20.4,C,AGRIBALYSE 3.1.1 direct (raw),10021,"Crevette, crue",20.4,,,3.83,Low-Medium,
+Seafood,shrimp_frozen,"Shrimp, frozen",19.9,C,AGRIBALYSE 3.1.1 direct (raw),10038,"Crevette, surgelée, crue",19.9,,,3.47,Low-Medium,
+Seafood,mussels,Mussels,5.33,C,AGRIBALYSE 3.1.1 direct (raw),10014,"Moule commune, crue",5.33,,,2.24,Medium,AGB bivalve value 5.33 includes processing/packaging/transport. Lower published values (0.5–1.0) from rope-cultured bivalve LCAs use a narrower farm-gate boundary. SNZ uses AGB convention for consistency.
+Seafood,oysters,Oysters,5.33,C,AGRIBALYSE 3.1.1 direct (raw),10035,"Huître creuse, crue",5.33,,,2.24,Medium,AGB bivalve value 5.33 includes processing/packaging/transport. Lower published values (0.5–1.0) from rope-cultured bivalve LCAs use a narrower farm-gate boundary. SNZ uses AGB convention for consistency.
+Seafood,scallops,"Scallops, raw",9.89,C,AGRIBALYSE 3.1.1 direct (raw),10045,"Coquille Saint-Jacques, noix, crue",9.89,,,2.9,Medium,
+Seafood,langoustine,Langoustine / Norway lobster,39.2,C,AGRIBALYSE 3.1.1 direct (raw),10024,"Langoustine, crue",39.2,,,1.56,Low,
+Dairy,cheese_generic,Cheese (generic),10.286,A,Quantis Foodservice direct,12726,Cheddar (AGB anchor),6.65,Quantis cheese,,1.79,High,Quantis cheese 10.286 represents US dairy supply chain (US grid for processing).
+Dairy,cheese_cheddar,Cheddar,10.286,B,AGRIBALYSE × Quantis-derived cheese ratio (1.547),12726,Cheddar,6.65,Quantis cheese (10.286),1.547,1.79,Medium,Ratio: Quantis 10.286 / AGB cheddar 6.65. Assumes proportional US-vs-FR carbon for cheese transfers to all cheese types.
+Dairy,cheese_parmesan,Parmesan,9.698,B,AGRIBALYSE × Quantis-derived cheese ratio (1.547),12120,Parmesan,6.27,Quantis cheese (10.286),1.547,1.77,Medium,Ratio: Quantis 10.286 / AGB cheddar 6.65. Assumes proportional US-vs-FR carbon for cheese transfers to all cheese types.
+Dairy,cheese_mozzarella,Mozzarella,7.378,B,AGRIBALYSE × Quantis-derived cheese ratio (1.547),19590,Mozzarella au lait de vache,4.77,Quantis cheese (10.286),1.547,1.78,Medium,Ratio: Quantis 10.286 / AGB cheddar 6.65. Assumes proportional US-vs-FR carbon for cheese transfers to all cheese types.
+Dairy,cheese_emmental,Emmental / Swiss,9.714,B,AGRIBALYSE × Quantis-derived cheese ratio (1.547),12115,Emmental ou emmenthal,6.28,Quantis cheese (10.286),1.547,1.77,Medium,Ratio: Quantis 10.286 / AGB cheddar 6.65. Assumes proportional US-vs-FR carbon for cheese transfers to all cheese types.
+Dairy,cheese_gruyere,Gruyère,9.807,B,AGRIBALYSE × Quantis-derived cheese ratio (1.547),12114,Gruyère,6.34,Quantis cheese (10.286),1.547,1.77,Medium,Ratio: Quantis 10.286 / AGB cheddar 6.65. Assumes proportional US-vs-FR carbon for cheese transfers to all cheese types.
+Dairy,cheese_brie,Brie,8.09,B,AGRIBALYSE × Quantis-derived cheese ratio (1.547),12020,"Brie, sans précision",5.23,Quantis cheese (10.286),1.547,2.22,Medium,Ratio: Quantis 10.286 / AGB cheddar 6.65. Assumes proportional US-vs-FR carbon for cheese transfers to all cheese types.
+Dairy,cheese_camembert,Camembert,8.043,B,AGRIBALYSE × Quantis-derived cheese ratio (1.547),12001,"Camembert, sans précision",5.2,Quantis cheese (10.286),1.547,1.76,Medium,Ratio: Quantis 10.286 / AGB cheddar 6.65. Assumes proportional US-vs-FR carbon for cheese transfers to all cheese types.
+Dairy,cheese_feta,Feta,9.853,B,AGRIBALYSE × Quantis-derived cheese ratio (1.547),12061,Feta de brebis,6.37,Quantis cheese (10.286),1.547,2.38,Medium,Ratio: Quantis 10.286 / AGB cheddar 6.65. Assumes proportional US-vs-FR carbon for cheese transfers to all cheese types.
+Dairy,cheese_blue,Blue cheese,10.858,B,AGRIBALYSE × Quantis-derived cheese ratio (1.547),12500,Roquefort,7.02,Quantis cheese (10.286),1.547,2.0,Medium,Ratio: Quantis 10.286 / AGB cheddar 6.65. Assumes proportional US-vs-FR carbon for cheese transfers to all cheese types.
+Dairy,cheese_comte,Comté / aged hard,9.868,B,AGRIBALYSE × Quantis-derived cheese ratio (1.547),12110,Comté,6.38,Quantis cheese (10.286),1.547,1.77,Medium,Ratio: Quantis 10.286 / AGB cheddar 6.65. Assumes proportional US-vs-FR carbon for cheese transfers to all cheese types.
+Dairy,cheese_goat,Goat cheese,7.919,B,AGRIBALYSE × cheese ratio (1.547) — proxy via Saint-Marcellin,12049,Saint-Marcellin,5.12,Quantis cheese (10.286),1.547,2.2,Medium-Low,No direct goat cheese in AGB Synthèse. Saint-Marcellin used as fresh-style cheese proxy.
+Dairy,butter_82,"Butter, 82% fat",12.281,B,AGRIBALYSE × cheese ratio (1.547) — see vulnerability note,16400,"Beurre à 82% MG, doux",7.94,Quantis cheese (10.286),1.547,1.09,Low-Medium,VULNERABILITY: cheese ratio applied to butter is mechanically questionable. Cheese ratio reflects 217% milk-to-cheese mass conversion + US grid for processing. Butter has different mass balance (cream-to-butter) and less processing energy. May overstate butter carbon. Recommend stage-aware adjustment in v2.1.
+Dairy,cream_heavy,Heavy cream,5.924,B,AGRIBALYSE × cheese ratio (1.547),19410,"Crème de lait, 30% MG, épaisse, rayon frais",3.83,Quantis cheese (10.286),1.547,1.24,Low-Medium,Same vulnerability as butter — fluid cream has different processing profile than aged cheese.
+Dairy,cream_light,Light cream / sour cream,4.161,B,AGRIBALYSE × cheese ratio (1.547),19431,"Crème de lait, 15 à 20% MG, légère, épaisse, rayon frais",2.69,Quantis cheese (10.286),1.547,1.32,Low-Medium,See butter vulnerability note
+Dairy,milk_whole,"Milk, whole",2.827,A,Quantis Foodservice direct,19024,"Lait entier, pasteurisé (anchor)",1.46,Quantis milk,,1.2,High,AGB whole milk 1.46. Quantis 2.827 reflects US dairy supply chain.
+Dairy,milk_2pct,"Milk, 2% / demi-écrémé",2.827,A,Quantis Foodservice direct (proxy),19042,"Lait demi-écrémé, pasteurisé",1.27,Quantis milk,,1.23,Medium-High,Quantis does not distinguish milk fat levels.
+Dairy,yogurt_plain,"Yogurt, plain",2.834,A,Quantis Foodservice direct,,,,Quantis yogurt,,,High,
+Dairy,almond_milk,Almond milk / drink,1.048,A,Quantis Foodservice direct,,,,Quantis almond drink,,,High,
+Dairy,ice_cream,Ice cream,7.842,A,Quantis Foodservice direct,,,,Quantis ice cream,,,High,
+Dairy,eggs,"Eggs (whole, raw)",2.932,A,Quantis Foodservice direct,22000,"Oeuf, cru",1.88,Quantis eggs,,2.44,High,"AGB eggs 1.88 vs Quantis 2.932 — large gap, reflecting US-vs-FR egg production"
+Grains,bread_white,"Bread, white (industrial)",1.891,A,Quantis Foodservice direct,7012,Pain courant français (anchor),0.776,Quantis bread,,2.34,High,Quantis bread 1.891 vs AGB 0.776 — Quantis reflects US industrial baking energy
+Grains,bread_whole_wheat,"Bread, whole wheat",1.898,B,AGRIBALYSE × bread ratio (2.437),7110,Pain complet ou intégral (à la farine T150),0.779,Quantis bread (1.891),2.437,2.34,Medium,
+Grains,bread_rye,"Bread, rye",1.852,B,AGRIBALYSE × bread ratio (2.437),7125,"Pain de seigle, et froment",0.76,Quantis bread (1.891),2.437,1.92,Medium,
+Grains,pasta_dry,"Pasta, dried (white)",2.443,A,Quantis Foodservice direct,9810,"Pâtes sèches standard, crues (anchor)",1.98,Quantis pasta,,3.08,High,AGB pasta 1.98 vs Quantis 2.443
+Grains,pasta_whole_wheat,"Pasta, whole wheat",1.87,C,AGRIBALYSE direct,9870,"Pâtes sèches, au blé complet, crues",1.87,,,3.14,Medium,AGB whole wheat pasta is lower than standard — may reflect different yields
+Grains,rice_white,"Rice, white, dry",1.665,A,Quantis Foodservice direct,9100,"Riz blanc, cru (anchor)",2.01,Quantis rice,,3.85,High,AGB rice 2.01 vs Quantis 1.665 — Quantis lower (US rice supply chain)
+Grains,rice_brown,"Rice, brown, dry",1.665,B,AGRIBALYSE × rice ratio (0.828),9102,"Riz complet, cru",2.01,Quantis rice (1.665),0.828,3.85,Medium,
+Grains,rice_basmati,"Rice, basmati / Thai",2.369,B,AGRIBALYSE × rice ratio (0.828),9119,"Riz thaï ou basmati, cru",2.86,Quantis rice (1.665),0.828,3.9,Medium,AGB basmati higher than standard rice (2.86 vs 2.01)
+Grains,quinoa,"Quinoa, dry",5.85,C,AGRIBALYSE direct,9340_1,"Quinoa, cru",5.85,,,3.9,Low-Medium,Note: AGB quinoa raw value 5.85 is materially higher than common assumptions. Reflects long-distance South American transport in AGB model. US-grown quinoa would be lower; flag for sourcing-specific factor.
+Grains,bulgur,"Bulgur wheat, dry",0.949,C,AGRIBALYSE direct,9690,"Boulgour de blé, cru",0.949,,,3.27,Medium,
+Grains,couscous,"Couscous, dry",1.48,C,AGRIBALYSE direct,9681,Couscous (semoule de blé dur),1.48,,,3.15,Medium-Low,
+Grains,oats,"Oats, dry",0.953,C,AGRIBALYSE direct,9310,"Avoine, crue",0.953,,,4.29,Low,AGB oats DQR 4.29 — high uncertainty
+Grains,flour_wheat,"Flour, wheat",1.142,A,Quantis Foodservice direct,,,,Quantis flour,,,High,
+Sweeteners,sugar_white,"Sugar, white",1.182,A,Quantis Foodservice direct,,,,Quantis sugar,,,High,
+Sweeteners,sugar_brown,"Sugar, brown",1.04,C,AGRIBALYSE direct,31017,Sucre roux,1.04,,,3.15,Medium,
+Sweeteners,honey,Honey,1.57,C,AGRIBALYSE direct,31008,Miel,1.57,,,2.53,Medium,
+Sweeteners,maple_syrup,Maple syrup,2.3,C,AGRIBALYSE direct,31034,Sirop d'érable,2.3,,,1.4,Medium,
+Seasonings,salt,Salt,0.628,A,Quantis Foodservice direct,,,,Quantis salt,,,High,
+Oils,olive_oil,"Olive oil, extra virgin",1.841,A,Quantis Foodservice direct,17270,Huile d'olive vierge extra (anchor),1.63,Quantis olive oil,,2.21,High,AGB 1.63 vs Quantis 1.841
+Oils,canola_oil,Canola / rapeseed oil,2.5,C,AGRIBALYSE direct,17130,Huile de colza,2.5,,,1.99,Medium-Low,No Quantis analog for individual seed oils
+Oils,sunflower_oil,Sunflower oil,2.36,C,AGRIBALYSE direct,17440,Huile de tournesol,2.36,,,1.77,Medium-Low,No Quantis analog for individual seed oils
+Oils,soybean_oil,Soybean oil,3.73,C,AGRIBALYSE direct,17420,Huile de soja,3.73,,,2.01,Medium-Low,No Quantis analog for individual seed oils
+Oils,peanut_oil,Peanut oil,4.27,C,AGRIBALYSE direct,17040,Huile d'arachide,4.27,,,2.54,Medium-Low,No Quantis analog for individual seed oils
+Oils,sesame_oil,Sesame oil,3.94,C,AGRIBALYSE direct,17400,Huile de sésame,3.94,,,1.98,Medium-Low,No Quantis analog for individual seed oils
+Oils,coconut_oil,Coconut oil,4.03,C,AGRIBALYSE direct,6,Huile de coco,4.03,,,2.4,Medium-Low,No Quantis analog for individual seed oils
+Oils,corn_oil,Corn oil,3.52,C,AGRIBALYSE direct,17190,Huile de maïs,3.52,,,2.7,Medium-Low,No Quantis analog for individual seed oils
+Oils,grapeseed_oil,Grapeseed oil,1.81,C,AGRIBALYSE direct,17350,Huile de pépins de raisin,1.81,,,1.79,Medium-Low,No Quantis analog for individual seed oils
+Oils,avocado_oil,Avocado oil,5.84,C,AGRIBALYSE direct,17100,Huile d'avocat,5.84,,,2.87,Medium-Low,No Quantis analog for individual seed oils
+Produce,lettuce_generic,Lettuce / leafy salad mix,1.158,A,Quantis Foodservice direct,20031,"Laitue, crue (anchor)",0.868,Quantis lettuce,,2.26,High,
+Produce,tomato_generic,Tomato,1.02,A,Quantis Foodservice direct,20047_1,"Tomate, crue (anchor)",0.75,Quantis tomatoes,,2.77,High,
+Produce,potato_generic,Potato,0.848,A,Quantis Foodservice direct,4008,"Pomme de terre, sans peau, crue (anchor)",0.788,Quantis potatoes,,2.26,High,
+Produce,carrot,Carrot,0.893,A,Quantis Foodservice direct,20009,"Carotte, crue (anchor)",0.396,Quantis carrots,,2.24,High,
+Produce,apple,Apple,0.827,A,Quantis Foodservice direct,13050,"Pomme, pulpe, crue (anchor)",0.408,Quantis apples,,2.01,High,
+Produce,banana,Banana,1.072,A,Quantis Foodservice direct,13005,"Banane, pulpe, crue",0.909,Quantis bananas,,2.61,High,
+Produce,grapes,Grapes,1.2,A,Quantis Foodservice direct,,,,Quantis grapes,,,High,
+Produce,lemon,Lemon,1.142,A,Quantis Foodservice direct,,,,Quantis lemons,,,High,
+Produce,mandarin,Mandarin / clementine,1.004,A,Quantis Foodservice direct,,,,Quantis mandarins,,,High,
+Produce,mushroom_button,Mushroom (cultivated),5.096,A,Quantis Foodservice direct,,AGB has only morel (6.17); Quantis covers cultivated,,Quantis mushrooms,,,High,AGB Synthèse only contains morels for raw mushrooms
+Produce,strawberry,Strawberry,1.365,A,Quantis Foodservice direct,,,,Quantis strawberries,,,High,
+Produce,watermelon,Watermelon,1.129,A,Quantis Foodservice direct,,,,Quantis watermelons,,,High,
+Produce,garlic,Garlic,0.942,A,Quantis Foodservice direct,,,,Quantis garlic,,,High,
+Produce,onion,Onion,0.678,B,AGRIBALYSE × produce category ratio (1.61),20034,"Oignon, cru",0.421,Produce category avg,1.61,2.39,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,bell_pepper,Bell pepper,1.151,B,AGRIBALYSE × produce category ratio (1.61),20041,"Poivron, vert, jaune ou rouge, cru",0.715,Produce category avg,1.61,3.11,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,zucchini,Zucchini / courgette,0.802,B,AGRIBALYSE × produce category ratio (1.61),20020,"Courgette, pulpe et peau, crue",0.498,Produce category avg,1.61,2.95,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,eggplant,Eggplant,0.76,B,AGRIBALYSE × produce category ratio (1.61),20053,"Aubergine, crue",0.472,Produce category avg,1.61,2.72,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,cucumber,Cucumber,0.824,B,AGRIBALYSE × produce category ratio (1.61),20019,"Concombre, pulpe et peau, cru",0.512,Produce category avg,1.61,2.64,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,broccoli,Broccoli,1.531,B,AGRIBALYSE × produce category ratio (1.61),20057,"Brocoli, cru",0.951,Produce category avg,1.61,3.27,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,cauliflower,Cauliflower,1.161,B,AGRIBALYSE × produce category ratio (1.61),20016,"Chou-fleur, cru",0.721,Produce category avg,1.61,2.1,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,asparagus_white,"Asparagus, white",2.64,B,AGRIBALYSE × produce category ratio (1.61),20282,"Asperge, blanche ou violette, pelée, crue",1.64,Produce category avg,1.61,2.75,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,asparagus_green,"Asparagus, green",2.64,B,AGRIBALYSE × produce category ratio (1.61),20279,"Asperge, verte, crue",1.64,Produce category avg,1.61,2.75,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,green_beans,Green beans,0.72,B,AGRIBALYSE × produce category ratio (1.61),20061_1,"Haricot vert, cru",0.447,Produce category avg,1.61,2.09,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,spinach,Spinach,0.681,B,AGRIBALYSE × produce category ratio (1.61),20059,"Épinard, cru",0.423,Produce category avg,1.61,2.58,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,arugula,Arugula / roquette,1.397,B,AGRIBALYSE × produce category ratio (1.61),20217,"Roquette, crue",0.868,Produce category avg,1.61,2.86,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,mache,Mâche / lambs lettuce,1.397,B,AGRIBALYSE × produce category ratio (1.61),20099,"Mâche, crue",0.868,Produce category avg,1.61,2.76,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,cabbage_white,"Cabbage, white",1.227,B,AGRIBALYSE × produce category ratio (1.61),20116,"Chou blanc, cru",0.762,Produce category avg,1.61,3.37,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,cabbage_red,"Cabbage, red",1.457,B,AGRIBALYSE × produce category ratio (1.61),20014,"Chou rouge, cru",0.905,Produce category avg,1.61,3.2,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,cabbage_green,"Cabbage, green",1.365,B,AGRIBALYSE × produce category ratio (1.61),20069,"Chou vert, cru",0.848,Produce category avg,1.61,3.2,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,kale,Kale,1.148,B,AGRIBALYSE × produce category ratio (1.61),20218,"Chou frisé, cru",0.713,Produce category avg,1.61,3.43,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,brussels_sprout,Brussels sprouts,0.906,B,AGRIBALYSE × produce category ratio (1.61),20058,"Chou de Bruxelles, cru",0.563,Produce category avg,1.61,3.56,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,artichoke,Artichoke,4.122,B,AGRIBALYSE × produce category ratio (1.61),20052,"Artichaut, cru",2.56,Produce category avg,1.61,2.64,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,beet,Beet (proxy: turnip),0.638,B,AGRIBALYSE × produce category ratio (1.61),20064,"Navet, pelé, cru",0.396,Produce category avg,1.61,2.83,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,celery,Celery,1.151,B,AGRIBALYSE × produce category ratio (1.61),20023,"Céleri branche, cru",0.715,Produce category avg,1.61,2.88,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,celery_root,Celery root,0.795,B,AGRIBALYSE × produce category ratio (1.61),20055,"Céleri-rave, cru",0.494,Produce category avg,1.61,2.97,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,fennel,Fennel,1.642,B,AGRIBALYSE × produce category ratio (1.61),20028,"Fenouil, cru",1.02,Produce category avg,1.61,3.14,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,leek,Leek,0.984,B,AGRIBALYSE × produce category ratio (1.61),20039,"Poireau, cru",0.611,Produce category avg,1.61,2.52,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,endive,Endive,1.386,B,AGRIBALYSE × produce category ratio (1.61),20026,"Endive, crue",0.861,Produce category avg,1.61,2.92,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,shallot,Shallot,0.634,B,AGRIBALYSE × produce category ratio (1.61),20097,"Échalote, crue",0.394,Produce category avg,1.61,3.16,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,pumpkin,Pumpkin,1.029,B,AGRIBALYSE × produce category ratio (1.61),20166,"Citrouille, pulpe, crue",0.639,Produce category avg,1.61,2.99,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,sweet_potato,Sweet potato,0.538,B,AGRIBALYSE × produce category ratio (1.61),4101,"Patate douce, crue",0.334,Produce category avg,1.61,3.21,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,avocado,Avocado,2.496,B,AGRIBALYSE × produce category ratio (1.61),13004,"Avocat, pulpe, cru",1.55,Produce category avg,1.61,2.81,Medium,"Produce ratio = avg(apple, potato, carrot, lettuce, tomato) Quantis/AGB ratios"
+Produce,pear,Pear,0.623,B,AGRIBALYSE × produce ratio (1.61),13037,"Poire, pulpe et peau, crue",0.387,Produce category avg,1.61,2.69,Medium,
+Produce,peach,Peach,0.952,B,AGRIBALYSE × produce ratio (1.61),13043,"Pêche, pulpe et peau, crue",0.591,Produce category avg,1.61,2.36,Medium,
+Produce,apricot,Apricot,2.335,B,AGRIBALYSE × produce ratio (1.61),13000,"Abricot, dénoyauté, cru",1.45,Produce category avg,1.61,2.18,Medium,
+Produce,cherry,Cherry,2.801,B,AGRIBALYSE × produce ratio (1.61),13008,"Cerise, dénoyautée, crue",1.74,Produce category avg,1.61,2.2,Medium,
+Produce,pineapple,Pineapple,2.19,B,AGRIBALYSE × produce ratio (1.61),13002,"Ananas, pulpe, cru",1.36,Produce category avg,1.61,2.86,Medium,
+Produce,mango,Mango (kiwi proxy),1.61,B,AGRIBALYSE × produce ratio (1.61),13021,"Kiwi, pulpe et graines, cru",1.0,Produce category avg,1.61,1.94,Medium,
+Produce,kiwi,Kiwi,1.61,B,AGRIBALYSE × produce ratio (1.61),13021,"Kiwi, pulpe et graines, cru",1.0,Produce category avg,1.61,1.94,Medium,
+Produce,orange,Orange,1.092,B,AGRIBALYSE × produce ratio (1.61),13034,"Orange, pulpe, crue",0.678,Produce category avg,1.61,3.1,Medium,
+Produce,blueberry,Blueberry,1.484,B,AGRIBALYSE × produce ratio (1.61),13028,"Myrtille, crue",0.922,Produce category avg,1.61,3.49,Medium,
+Produce,raspberry,Raspberry,2.496,B,AGRIBALYSE × produce ratio (1.61),13015,"Framboise, crue",1.55,Produce category avg,1.61,4.05,Medium,
+Produce,cantaloupe,Melon / cantaloupe (watermelon proxy),1.095,B,AGRIBALYSE × produce ratio (1.61),13036,"Pastèque, pulpe, crue",0.68,Produce category avg,1.61,2.87,Medium,
+Produce,fig,Fig,0.984,B,AGRIBALYSE × produce ratio (1.61),13012,"Figue, crue",0.611,Produce category avg,1.61,3.49,Medium,
+Legumes,soy_meat_alt,Plant-based meat (soy),3.959,A,Quantis Foodservice direct,,,,Quantis meat alternatives,,,High,
+Legumes,tofu,Tofu,1.0,C,AGRIBALYSE direct,20904,"Tofu, nature",1.0,,,2.04,Medium,
+Legumes,tempeh,Tempeh,2.37,C,AGRIBALYSE direct,20917,Tempeh,2.37,,,2.78,Low-Medium,
+Legumes,beans_canned,"Beans, canned (generic)",1.427,A,Quantis Foodservice direct,,,,Quantis beans canned,,,High,
+Legumes,chickpea_dry,"Chickpea, dry",0.899,C,AGRIBALYSE direct,20516,"Pois chiche, sec",0.899,,,3.68,Low-Medium,Dried/raw form
+Legumes,lentil_brown,"Lentil, brown (cooked)",0.409,C,AGRIBALYSE direct,20502,"Haricot blanc, cuit",0.409,,,3.26,Low-Medium,Dried/raw form
+Legumes,white_bean_dry,"White bean, dry",0.448,C,AGRIBALYSE direct,20501,"Haricot blanc, sec",0.448,,,3.41,Low-Medium,Dried/raw form
+Legumes,red_bean_dry,"Red bean, dry",0.858,C,AGRIBALYSE direct,20525,"Haricot rouge, sec",0.858,,,3.27,Low-Medium,Dried/raw form
+Nuts,almonds,Almonds,3.059,A,Quantis Foodservice direct,,,,Quantis almonds,,,High,
+Nuts,peanuts,Peanuts,1.963,A,Quantis Foodservice direct,,,,Quantis peanuts,,,High,
+Sweeteners,chocolate_dark,"Chocolate, dark",12.383,A,Quantis Foodservice direct,31074,Chocolat noir 70% (AGB analog: 19.1),19.1,Quantis chocolate,,1.89,High,AGB dark chocolate 19.1 vs Quantis 12.383 — Quantis lower; uses US cocoa supply chain
+Beverages,coffee_beans,"Coffee, beans (dry)",7.034,A,Quantis Foodservice direct,,,,Quantis coffee,,,High,See Section 9 of methodology for per-liter brewed values
+Beverages,tea_brewed_per_L,"Tea, brewed (per L)",1.278,A,Quantis Foodservice direct (per L liquid),,,,Quantis tea,,,Medium-High,"Unit is per L brewed liquid, NOT per kg dry leaves"
+Beverages,orange_juice,Orange juice (per L),1.943,A,Quantis Foodservice direct,,,,Quantis OJ,,,High,
